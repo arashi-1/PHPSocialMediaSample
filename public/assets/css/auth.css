@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212; /* Dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #e0e0e0; /* Default text color */
+}
+
+.auth-container {
+  background: #1e1e1e; /* Dark card */
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.6);
+  width: 350px;
+  text-align: center;
+}
+
+.auth-container h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #ffffff; /* White for headings */
+}
+
+.auth-container h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #bbbbbb; /* Softer gray */
+}
+
+.auth-container form input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #333; /* Dark border */
+  background: #2b2b2b; /* Input background */
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  color: #e0e0e0; /* Text inside input */
+}
+
+.auth-container form input:focus {
+  border: 1px solid #2e89ff; /* Highlight focus */
+  background: #333;
+}
+
+.auth-container .btn {
+  width: 100%;
+  padding: 10px;
+  background: #2e89ff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-container .btn:hover {
+  background: #1b63c2;
+}
+
+.switch-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #bbbbbb;
+}
+
+.switch-link a {
+  color: #2e89ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.switch-link a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,295 @@
+/* Body Background */
+body {
+  font-family: Arial, sans-serif;
+  background: #121212; /* Dark background for body */
+  margin: 0;
+  padding: 0;
+  color: #eaeaea; /* Light text color for better readability */
+  -webkit-text-fill-color: #fff;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 20px auto;
+  gap: 20px;
+}
+.left-panel {
+  width: 40%;
+}
+.right-panel {
+  width: 60%;
+}
+
+/* Logo */
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #eaeaea; /* Light color for the logo */
+}
+
+/* Profile Card */
+.profile-card {
+  background: #2a2f3b; /* Dark background for profile card */
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); /* Slightly stronger shadow for dark theme */
+}
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.btn {
+  background: #1e90ff; /* Bright blue for buttons */
+  color: #fff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #0056b3;
+}
+
+/* Post Form */
+.card {
+  background: #1c1c1c; /* Dark background for post cards */
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); /* Stronger shadow */
+  margin-bottom: 20px;
+  color: #eaeaea; /* Light text color for cards */
+}
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  margin-left: -10px;
+  border-radius: 6px;
+  border: 1px solid #444444; /* Darker border for textarea */
+  background: #2a2a2a; /* Slightly lighter background */
+  color: #eaeaea;
+}
+.btn-secondary {
+  background: #6c757d; /* Secondary gray button */
+  color: #fff;
+}
+.btn-secondary:hover {
+  background: #5a6268;
+}
+
+/* Smooth slide animation */
+.profile-edit-card {
+  animation: fadeIn 0.3s ease-in-out;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Post Card (used for both create + posts) */
+.post-card {
+  background: #1c1c1c; /* Dark background for post cards */
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); /* Stronger shadow */
+  margin-bottom: 20px;
+  color: #eaeaea; /* Light text color */
+  width: 50%;
+}
+
+/* Inner Content same for form & posts */
+.post-content {
+  background: #2a2a2a; /* Dark background for post content */
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 10px;
+  text-align: center;
+  color: #eaeaea;
+}
+
+/* Textarea same style as post box */
+.post-content textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #444444;
+  margin-bottom: 10px;
+  resize: vertical;
+  background: #2a2a2a; /* Dark background */
+  color: #eaeaea; /* Light text */
+}
+
+/* Upload field */
+.post-content input[type="file"] {
+  margin-bottom: 10px;
+  background: #333333; /* Dark background for file upload */
+  color: #fff;
+  border-radius: 6px;
+  -webkit-text-fill-color: currentColor;
+}
+
+/* Buttons row */
+.post-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Post Image */
+.post-img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* Actions inside same box */
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.small-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+}
+.post-user {
+  font-weight: bold;
+  color: #eaeaea;
+}
+.post-date {
+  font-size: 12px;
+  color: #888888; /* Gray color for date */
+}
+.post-desc {
+  margin: 10px 0;
+}
+.post-img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.delete-btn {
+  color: red;
+  text-decoration: none;
+}
+.logout-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #e44c3e; /* light red */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px; /* curved rectangle */
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.logout-btn:hover {
+  background: #ff3434; /* slightly darker red on hover */
+}
+.likeBtn {
+  background-color: #007bff; /* Blue */
+  color: white;
+}
+.dislikeBtn {
+  background-color: #dc3545; /* Red */
+  color: white;
+}
+
+.profile-edit-card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 50px auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.profile-edit-card h3 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+.field input[type="text"],
+.field input[type="number"],
+.field input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #2c2c2c;
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.field input[type="file"] {
+  padding: 8px;
+  -webkit-text-fill-color: currentColor;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #6200ee;
+  box-shadow: 0 0 0 2px rgba(98, 0, 238, 0.2);
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #6200ee;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #3700b3;
+}
